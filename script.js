@@ -340,6 +340,123 @@ Affiliate marketing adalah bisnis online dengan mempromosikan produk orang lain 
         `,
         createdAt: "2026-11-11"
    },
+
+    {
+        id: 9,
+        course: "Cyberpreneurship",
+        title: "Pertemuan 10 - Toko Online",
+        summary: `
+1. Pengertian Toko Online
+Toko online adalah tempat berjualan melalui internet yang memungkinkan penjual dan pembeli melakukan transaksi tanpa harus bertemu secara langsung. Produk yang dijual beragam, mulai dari pakaian, elektronik, kosmetik, hingga kebutuhan rumah tangga.
+
+Kelebihan toko online:
+- Menghemat biaya operasional karena tidak membutuhkan toko fisik.
+- Dapat dikelola kapan saja dan dari mana saja.
+- Produk dapat dilihat pelanggan selama 24 jam.
+- Jangkauan pemasaran lebih luas hingga luar negeri.
+- Mempermudah proses transaksi jual beli.
+
+Kekurangan toko online:
+- Membutuhkan keahlian untuk membuat dan mengelolanya.
+- Hanya dapat diakses oleh orang yang memiliki internet.
+- Berisiko terjadi penipuan online.
+- Terdapat biaya tambahan untuk pengiriman barang.
+
+2. Tahapan Pembelian Secara Online
+Proses transaksi di toko online umumnya melalui lima tahapan:
+1. Memilih barang: Pembeli menentukan produk dan memberikan alamat pengiriman.
+2. Rekap pesanan: Penjual mencatat pesanan dan menghitung total pembayaran beserta ongkir.
+3. Pembayaran: Pembeli mentransfer uang sesuai jumlah yang ditentukan.
+4. Konfirmasi pembayaran: Pembeli mengirimkan bukti transfer kepada penjual.
+5. Pengiriman barang: Penjual mengirimkan pesanan melalui jasa ekspedisi dan memberikan nomor resi.
+
+3. Cara Membuat Toko Online
+Terdapat tiga cara untuk menjalankan toko online:
+- Website: Membuat toko sendiri menggunakan domain dan CMS seperti WordPress, WooCommerce, atau OpenCart. Tampilannya lebih profesional dan dapat diatur sendiri.
+- Marketplace: Berjualan melalui platform seperti Shopee, Tokopedia, Bukalapak, dan Lazada dengan proses pendaftaran yang mudah.
+- Social Media: Memanfaatkan Instagram dan Facebook dengan mengunggah foto produk, harga, deskripsi, serta kontak penjual.
+
+4. Reseller dan Dropship
+Reseller adalah penjual yang membeli produk dari supplier untuk dijual kembali kepada konsumen. Reseller harus memiliki stok barang sendiri.
+
+Kelebihan:
+- Mengetahui jumlah stok barang.
+- Dapat menjelaskan kondisi produk secara detail.
+- Bisa melayani pembeli secara online maupun offline.
+- Berpeluang mendapatkan keuntungan lebih besar.
+
+Kekurangan:
+- Membutuhkan modal untuk membeli stok.
+- Harus mengurus pengemasan dan pengiriman barang.
+
+Dropship adalah sistem penjualan ketika penjual tidak perlu menyimpan stok barang. Pesanan diteruskan kepada supplier, kemudian supplier mengirimkan barang langsung kepada konsumen atas nama dropshipper.
+
+Kelebihan:
+- Tidak membutuhkan modal untuk stok barang.
+- Tidak perlu mengurus pengemasan.
+- Bisa dilakukan kapan saja dan dari mana saja.
+- Dapat menjual berbagai jenis produk.
+
+Kekurangan:
+- Harus berkomunikasi dengan supplier dan konsumen.
+- Informasi stok barang terkadang tidak selalu diperbarui.
+- Tidak mengetahui kondisi produk secara langsung.
+
+5. Metode Pembayaran dan Pengiriman
+Metode pembayaran toko online:
+- Cash On Delivery (COD).
+- Transfer bank.
+- Kartu kredit.
+- Online Payment Processor.
+- Western Union.
+- Cek.
+- E-wallet (dompet digital).
+
+Jasa pengiriman barang:
+- Pos Indonesia.
+- JNE.
+- Wahana.
+- J&T.
+- GoSend.
+- Grab Express.
+Pemilihan metode pembayaran dan jasa pengiriman bertujuan mempermudah transaksi serta memastikan barang sampai kepada pembeli.
+
+6. Marketplace
+Marketplace adalah platform internet yang mempertemukan penjual dan pembeli untuk melakukan transaksi jual beli.
+
+Kelebihan marketplace:
+- Mudah digunakan, termasuk bagi pemula.
+- Memiliki fitur lengkap seperti pilihan ekspedisi dan perhitungan ongkir otomatis.
+- Dapat digunakan secara gratis untuk fitur dasar.
+- Lebih dipercaya karena memiliki ulasan dan penilaian pelanggan.
+- Menggunakan rekening bersama untuk meningkatkan keamanan transaksi.
+- Memiliki banyak pengunjung sehingga penjual lebih mudah mendapatkan pembeli.
+Kekurangan marketplace:
+- Terjadi persaingan harga antarpenjual.
+- Pembeli mudah berpindah ke toko lain.
+- Penjual tidak memiliki kendali penuh terhadap tampilan dan aturan toko.
+Contoh marketplace: Tokopedia, Shopee, Bukalapak, dan Lazada.
+
+7. Tips Mengelola Toko Online
+Agar toko online dapat berkembang dan menarik pelanggan, beberapa hal yang perlu diperhatikan adalah:
+1. Menampilkan informasi toko dan kontak yang jelas.
+2. Mengoptimalkan SEO agar toko mudah ditemukan melalui Google.
+3. Membangun kepercayaan pelanggan.
+4. Memperbarui produk secara berkala.
+5. Memberikan deskripsi produk yang lengkap.
+6. Menggunakan foto produk yang jelas dan menarik.
+7. Membuat tampilan toko profesional dan mudah diakses.
+8. Menyediakan beberapa pilihan komunikasi dengan pelanggan.
+9. Menawarkan beberapa pilihan jasa pengiriman.
+10. Melakukan promosi melalui media sosial, email marketing, dan iklan.
+11. Memberikan pelayanan pelanggan yang cepat dan sopan.
+12. Menyediakan beberapa pilihan rekening pembayaran.
+
+Kesimpulan
+Toko online merupakan salah satu peluang bisnis digital yang dapat menghasilkan pendapatan melalui internet. Bisnis ini memiliki keunggulan dari segi biaya, waktu, dan jangkauan pemasaran dibandingkan toko fisik. Untuk memulainya, seseorang dapat menggunakan website, marketplace, atau media sosial dengan menerapkan sistem reseller maupun dropship. Agar bisnis berkembang, penjual perlu memperhatikan kualitas produk, kepercayaan pelanggan, pelayanan, dan strategi promosi.
+        `,
+        createdAt: "2026-11-29"
+   },
 ];
 
 
