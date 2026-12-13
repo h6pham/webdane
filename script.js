@@ -457,6 +457,178 @@ Toko online merupakan salah satu peluang bisnis digital yang dapat menghasilkan 
         `,
         createdAt: "2026-11-29"
    },
+
+    {
+        id: 10,
+        course: "Cyberpreneurship",
+        title: "Pertemuan 11 - Social Media",
+        summary: `
+1. Pengertian Social Media
+Social media adalah media komunikasi dan interaksi secara online yang memungkinkan pengguna berbagi informasi tanpa batasan jarak dan waktu. Contohnya Facebook, Instagram, YouTube, WhatsApp, dan Twitter.
+
+Karakteristik social media:
+- Pesan dapat menjangkau banyak orang.
+- Pengguna bisa membuat dan membagikan konten.
+- Informasi menyebar dengan cepat.
+- Pengguna dapat memberikan respons atau tanggapan.
+
+2. Kelebihan dan Kekurangan Social Media
+Kelebihan:
+- Menghubungkan orang dari berbagai daerah.
+- Memiliki banyak pengguna.
+- Membantu bisnis menjangkau pasar lebih luas.
+- Fitur dasarnya dapat digunakan secara gratis.
+- Memudahkan promosi dan penyebaran informasi.
+
+Kekurangan:
+- Berpotensi menyebarkan hoaks.
+- Dapat mengganggu aktivitas dan menimbulkan kecanduan.
+- Memiliki risiko penipuan online.
+
+3. Jenis-Jenis Social Media
+- Collaboration: Google Drive dan Wikipedia.
+- Video Sharing: YouTube.
+- Image Sharing: Instagram dan Pinterest.
+- Networking: Facebook dan LinkedIn.
+- Blogging: Blogger dan WordPress.
+- Microblogging: Twitter.
+
+4. Mindset dalam Social Media
+Penggunaan social media untuk bisnis perlu dilakukan secara natural dan tidak terkesan seperti robot. Komunikasi harus berjalan dua arah, serta konten yang dibuat sebaiknya menarik dan bermanfaat, bukan hanya berisi iklan.
+
+5. Tahapan Social Media
+1. Listening: Mendengarkan dan memahami kebutuhan audiens.
+2. Joining: Mulai bergabung dalam percakapan.
+3. Participating: Ikut berinteraksi secara aktif.
+4. Creating: Membuat dan membagikan konten sendiri.
+
+6. Hal yang Perlu Diperhatikan
+- Privacy: Hindari membagikan informasi pribadi seperti NIK, KK, dan alamat rumah.
+- Transparency: Konten yang dibagikan dapat menyebar luas dan menjadi konsumsi publik.
+- Copyright: Gunakan konten milik sendiri atau cantumkan izin dan sumber jika menggunakan karya orang lain.
+
+7. Kesalahan dalam Social Media
+- Tidak konsisten membuat postingan.
+- Tidak memiliki target audiens yang jelas.
+- Terlalu sering mengunggah konten.
+- Hanya melakukan komunikasi satu arah.
+- Lambat merespons audiens.
+- Mencampurkan akun pribadi dan bisnis.
+- Membeli followers.
+- Menggunakan terlalu banyak platform sekaligus.
+
+Kesimpulan
+Social media dapat membantu bisnis menjangkau pelanggan, membangun hubungan, dan mempromosikan produk. Namun, penggunaannya membutuhkan strategi, komunikasi aktif, konsistensi, serta perhatian terhadap privasi dan hak cipta.
+        `,
+        createdAt: "2026-12-09"
+    },
+    
+    {
+        id: 11,
+        course: "Cyberpreneurship",
+        title: "Pertemuan 12 - Email Marketing",
+        summary: `
+1. Pengertian Email Marketing
+Email marketing adalah strategi pemasaran yang dilakukan melalui email untuk menjangkau calon pelanggan maupun pelanggan yang sudah ada.
+
+Email yang efektif perlu memiliki:
+- Subject atau judul email yang menarik.
+- Isi yang sesuai dengan kebutuhan audiens.
+- Penjelasan manfaat produk atau layanan.
+- Bukti pendukung seperti testimoni atau studi kasus.
+- Call to Action (CTA) yang jelas.
+- Bahasa yang mudah dipahami.
+
+2. Keuntungan Email Marketing
+- Biaya pemasaran relatif terjangkau.
+- Membantu menjaga hubungan dengan pelanggan.
+- Pesan dapat dikirim secara langsung.
+- Penyampaian informasi berlangsung cepat.
+- Dapat menyertakan tautan menuju website.
+- Hasil kampanye dapat diukur melalui jumlah email terkirim, dibuka, dan diklik.
+- Memungkinkan pengelompokan pelanggan berdasarkan kebutuhan.
+
+3. Jenis-Jenis Email Marketing
+1. Promotional Email: Email berisi promosi, diskon, atau penawaran produk.
+2. Relational Email: Email untuk menjaga hubungan dengan pelanggan, seperti newsletter, artikel, survei, dan ucapan selamat datang.
+3. Transactional Email: Email otomatis yang berkaitan dengan transaksi, seperti konfirmasi pesanan, pembayaran, pengiriman, dan pengaturan ulang kata sandi.
+
+4. Cara Membangun Email List
+- Menyediakan formulir pendaftaran di website.
+- Menawarkan langganan setelah pelanggan melakukan pembelian.
+- Memberikan hadiah atau konten gratis sebagai daya tarik.
+- Menggunakan CTA yang jelas agar pengunjung tertarik mendaftar.
+
+5. Teknik Pengiriman Email
+- Broadcast: Email dikirim secara manual kepada daftar pelanggan, misalnya untuk newsletter, promosi, atau informasi terbaru.
+- Triggered: Email dikirim secara otomatis setelah pelanggan melakukan tindakan tertentu, seperti mendaftar, melakukan pembelian, atau meninggalkan keranjang belanja.
+
+6. Jenis Campaign Email
+1. Indoctrination Campaigns: Email untuk memperkenalkan merek dan memberikan pemahaman mengenai bisnis kepada subscriber baru.
+2. Engagement Campaigns: Kampanye untuk meningkatkan keterlibatan pelanggan dan mendorong mereka melakukan pembelian.
+3. Ascension Campaigns: Email setelah pelanggan melakukan pembelian untuk mendorong pembelian ulang atau menawarkan produk lainnya.
+4. Segmentation Campaigns: Kampanye untuk mengelompokkan pelanggan berdasarkan minat dan kebutuhan mereka.
+5. Reengagement Campaigns: Email untuk pelanggan yang sudah tidak aktif agar kembali berinteraksi dengan bisnis.
+
+7. Opt-in dan Opt-out
+- Opt-in: Metode mendapatkan alamat email subscriber melalui pendaftaran secara sukarela.
+  - Single Opt-in: Pelanggan langsung terdaftar setelah mengisi formulir.
+  - Double Opt-in: Pelanggan harus melakukan verifikasi melalui tautan yang dikirim ke email sebelum terdaftar.
+- Opt-out: Tindakan berhenti menerima informasi atau promosi melalui email. Biasanya tersedia melalui tautan unsubscribe.
+
+Kesimpulan
+Email marketing merupakan strategi pemasaran digital untuk menjangkau pelanggan, menyampaikan promosi, dan menjaga hubungan dalam jangka panjang. Pengiriman email perlu disesuaikan dengan kebutuhan pelanggan, menggunakan konten menarik, serta memberikan pilihan untuk berhenti berlangganan.
+        `,
+        createdAt: "2026-12-09"
+    },
+    
+    {
+        id: 12,
+        course: "Cyberpreneurship",
+        title: "Pertemuan 13 - Landing Page",
+        summary: `
+1. Pengertian Landing Page
+Landing page adalah halaman website yang dibuat dengan tujuan khusus untuk mengarahkan pengunjung melakukan tindakan tertentu, seperti membeli produk, mengisi formulir, atau mendaftarkan diri.
+
+Perbedaan Landing Page dan Homepage:
+- Homepage: Halaman utama website yang memiliki banyak informasi, menu, dan tautan untuk mengarahkan pengunjung ke berbagai bagian website.
+- Landing Page: Halaman khusus yang berfokus pada satu tujuan utama dan biasanya memiliki sedikit tautan agar pengunjung tidak kehilangan fokus.
+
+2. Fungsi Landing Page
+- Menarik perhatian pengunjung terhadap produk atau layanan.
+- Memperkenalkan penawaran secara lebih terarah.
+- Mengumpulkan informasi calon pelanggan melalui formulir.
+- Mendorong pengunjung melakukan tindakan tertentu.
+- Meningkatkan peluang terjadinya penjualan atau pendaftaran.
+
+3. Jenis-Jenis Landing Page
+1. Lead Generation: Landing page untuk mengumpulkan informasi calon pelanggan, seperti nama, email, dan nomor telepon melalui formulir.
+2. Click-Through: Landing page yang mengarahkan pengunjung untuk mengklik tombol menuju halaman lain, biasanya halaman pembelian atau penawaran produk.
+
+4. Struktur Landing Page
+1. Headline: Judul utama untuk menarik perhatian dan menggambarkan isi halaman. Sebaiknya singkat dan jelas.
+2. Gambar / Video: Elemen visual untuk memberikan gambaran mengenai produk atau layanan.
+3. Manfaat: Menjelaskan keuntungan yang diperoleh pengunjung dari produk atau layanan.
+4. Call to Action (CTA): Ajakan yang mengarahkan pengunjung melakukan tindakan tertentu, seperti membeli produk atau mencoba layanan.
+5. Page Fold: Batas tampilan halaman sebelum pengunjung melakukan scroll.
+   - Above the Fold: Bagian yang langsung terlihat tanpa scroll.
+   - Below the Fold: Bagian yang terlihat setelah pengunjung melakukan scroll.
+   CTA sebaiknya tersedia pada kedua bagian tersebut.
+6. Link Navigasi: Tautan ke bagian lain website. Jumlahnya sebaiknya dibatasi agar pengunjung tetap fokus.
+7. Deskripsi: Penjelasan singkat dan jelas mengenai produk atau layanan serta keunggulannya.
+8. Testimonial / Social Proof: Bukti pengalaman pelanggan, seperti ulasan, kutipan, video testimonial, atau logo pelanggan.
+9. Trust Element: Elemen untuk meningkatkan kepercayaan pengunjung, misalnya sertifikat keamanan SSL yang ditandai dengan HTTPS.
+
+5. Cara Membuat Landing Page
+Landing page dapat dibuat menggunakan CMS WordPress melalui dua cara:
+1. WordPress Themes: Memilih tema yang dirancang untuk landing page, seperti Hestia, Superb Landing Page Lite, West, Business Elite, dan Author Landing Page.
+2. Plugin WordPress: Menggunakan plugin khusus agar pembuatan halaman lebih mudah dan dapat dilakukan tanpa harus menguasai bahasa pemrograman.
+
+Kesimpulan
+Landing page merupakan halaman website yang dirancang untuk mencapai tujuan pemasaran tertentu. Halaman yang efektif memiliki struktur jelas, tampilan menarik, informasi yang mudah dipahami, CTA yang tepat, dan elemen yang meningkatkan kepercayaan pengunjung.
+        `,
+        createdAt: "2026-12-09"
+    }
 ];
 
 
